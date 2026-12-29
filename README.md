@@ -27,20 +27,24 @@ The project explores sales performance across different product categories, bran
 - Data Visualization
 - Interactive Dashboard
 
+## 📂 Project File
+
+📊 **[View / Download Unilever Sales Excel Project](./Unilever%20Sales%20Excel%20Project.xlsx)**
+
 ## 📂 Project Structure
 
 | Sheet Name | Description |
 |---|---|
 | Cleaned_Data | Cleaned dataset containing 190,758 records |
 | Quality_Summary | Data quality checks and summary |
-| Power_Query_Steps | Documentation of data cleaning steps |
-| Monthly Trend Time Pivot | Monthly revenue and units sold analysis |
+| Power_Query_Steps | Data cleaning documentation |
+| Monthly Trend Time Pivot | Monthly sales trend analysis |
 | Category Performance Pivot | Category-wise sales performance |
 | Brand Performance Pivot | Brand-wise sales analysis |
 | Region Performance Pivot | Regional performance analysis |
 | Chanal Mix Pivot | Sales channel analysis |
 | Promo Pivot | Promotional performance analysis |
-| SKU Pivot | SKU-level performance analysis |
+| SKU Pivot | SKU-level sales analysis |
 | KPI's | Key performance indicators |
 | Dashboard | Interactive sales dashboard |
 
@@ -58,7 +62,7 @@ The project explores sales performance across different product categories, bran
 - Regional revenue performance is relatively balanced across Central, North, and South regions.
 - Retail, Discount, and E-commerce channels contribute to overall revenue.
 - SKU-level analysis helps identify high-performing products.
-- Promotional analysis provides insights into pricing and sales performance.
+- Promotional analysis provides insights into sales patterns.
 
 ## 🧹 Data Cleaning & Preparation
 
@@ -71,7 +75,7 @@ Key steps included:
 3. Creating Year, Month, and MonthName columns.
 4. Checking missing and invalid dates.
 5. Reviewing repeated date occurrences without removing valid records.
-6. Preserving original records and fields.
+6. Preparing structured data for analysis.
 
 ## 📈 Dashboard
 
@@ -110,8 +114,14 @@ The Excel dashboard presents:
 
 Aspiring Data Analyst | Excel | SQL | Power BI | Tableau | Python
 
-GitHub Profile: https://github.com/AmanShrivas82
+🔗 GitHub Profile: [View Profile](https://github.com/AmanShrivas82)
 
 ---
 
 ⭐ If you find this project useful, feel free to explore the repository!
+
+
+
+
+
+
